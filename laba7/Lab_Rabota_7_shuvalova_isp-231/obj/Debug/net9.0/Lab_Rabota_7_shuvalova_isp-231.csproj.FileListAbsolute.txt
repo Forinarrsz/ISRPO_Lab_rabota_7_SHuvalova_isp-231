@@ -1,0 +1,14 @@
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\bin\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.exe
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\bin\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.deps.json
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\bin\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.runtimeconfig.json
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\bin\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.dll
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\bin\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.pdb
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.AssemblyInfoInputs.cache
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.AssemblyInfo.cs
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.dll
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\refint\Lab_Rabota_7_shuvalova_isp-231.dll
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.pdb
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\Lab_Rabota_7_shuvalova_isp-231.genruntimeconfig.cache
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\Lab_Rabota_7_shuvalova_isp-231\obj\Debug\net9.0\ref\Lab_Rabota_7_shuvalova_isp-231.dll

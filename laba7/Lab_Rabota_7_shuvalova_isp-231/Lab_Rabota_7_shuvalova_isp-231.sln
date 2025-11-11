@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab_Rabota_7_shuvalova_isp-231", "Lab_Rabota_7_shuvalova_isp-231.csproj", "{8D36147F-8191-48F0-B170-CF51273A9261}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PickRandomCards", "..\PickRandomCards\PickRandomCards.csproj", "{8F625268-F774-4090-AD3B-F42A0EC4AC40}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D36147F-8191-48F0-B170-CF51273A9261}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D36147F-8191-48F0-B170-CF51273A9261}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D36147F-8191-48F0-B170-CF51273A9261}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D36147F-8191-48F0-B170-CF51273A9261}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F625268-F774-4090-AD3B-F42A0EC4AC40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F625268-F774-4090-AD3B-F42A0EC4AC40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F625268-F774-4090-AD3B-F42A0EC4AC40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F625268-F774-4090-AD3B-F42A0EC4AC40}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {88A7444C-BE7B-4F85-B33F-7B9C0444DF10}
+	EndGlobalSection
+EndGlobal

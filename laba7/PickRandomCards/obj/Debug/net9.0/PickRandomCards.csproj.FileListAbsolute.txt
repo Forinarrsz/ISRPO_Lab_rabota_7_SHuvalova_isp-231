@@ -1,0 +1,14 @@
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\bin\Debug\net9.0\PickRandomCards.exe
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\bin\Debug\net9.0\PickRandomCards.deps.json
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\bin\Debug\net9.0\PickRandomCards.runtimeconfig.json
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\bin\Debug\net9.0\PickRandomCards.dll
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\bin\Debug\net9.0\PickRandomCards.pdb
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.AssemblyInfoInputs.cache
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.AssemblyInfo.cs
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.dll
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\refint\PickRandomCards.dll
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.pdb
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\PickRandomCards.genruntimeconfig.cache
+C:\Users\User\Documents\vs college\Laboratornie_ISRPO\PickRandomCards\obj\Debug\net9.0\ref\PickRandomCards.dll
